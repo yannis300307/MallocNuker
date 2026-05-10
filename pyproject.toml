@@ -1,0 +1,7 @@
+[project]
+name = "MallocNuker"
+version = "0.1.0"
+description = "A CLI app to destroy every allocation in your program."
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = []
